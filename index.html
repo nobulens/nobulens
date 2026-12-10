@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nobu – Cosplay-, Portrait- und Eventfotografie | Oberpfalz</title>
+<meta name="description" content="Axel aka Nobu (nobulens): Mediengestalter Bild und Ton, Cutter und TFP-Fotograf für Cosplay, Street Portrait und Events in der Oberpfalz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12111A; --panel:#1C1A28; --text:#F1EEF8; --muted:#A9A4BC; --pink:#FF3D81;
+  --display:'Syne',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--text);font:400 1.05rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+header{position:sticky;top:0;z-index:5;background:rgba(18,17,26,.92);backdrop-filter:blur(8px)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+header strong{font:800 1.1rem var(--display)}
+nav a{margin-left:1.25rem;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--text)}
+.hero{padding:clamp(3rem,10vw,7rem) 0 3rem}
+.hero h1{font:800 clamp(4rem,19vw,12rem)/.85 var(--display);letter-spacing:-.04em}
+.hero p{max-width:34rem;margin-top:1.75rem;font-size:1.2rem;color:var(--muted)}
+.hero .btn{display:inline-block;margin-top:1.75rem;padding:.8rem 1.5rem;background:var(--pink);color:#12111A;font-weight:500;text-decoration:none;border-radius:999px}
+.hero .btn:hover{background:#ff6a9f}
+section{padding:3.5rem 0}
+h2{font:700 clamp(1.8rem,5vw,2.6rem)/1.1 var(--display);margin-bottom:1.5rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.filters button{font:inherit;font-size:.95rem;color:var(--text);background:transparent;border:1px solid #3a3750;padding:.4rem 1rem;border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#12111A}
+.grid{columns:3 260px;column-gap:1rem}
+.grid figure{break-inside:avoid;margin:0 0 1rem;background:var(--panel);border-radius:6px;overflow:hidden;min-height:180px}
+.grid img{display:block;width:100%;height:auto}
+.grid figure[hidden]{display:none}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:6px;background:var(--panel)}
+.about{display:grid;gap:2rem;grid-template-columns:1fr}
+@media(min-width:760px){.about{grid-template-columns:280px 1fr}}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--panel)}
+.about p{max-width:38rem;margin-bottom:1rem;color:var(--muted)}
+.contact a.big{display:block;font:700 clamp(1.3rem,5vw,2.4rem) var(--display);text-decoration:none;margin-bottom:.5rem;word-break:break-all}
+.contact a.big:hover{color:var(--pink)}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid #2a2840}
+footer a{margin-right:1rem}
+.legal{padding:2rem 0}
+.legal h3{font:700 1.2rem var(--display);margin:1.5rem 0 .5rem}
+.legal p{color:var(--muted);max-width:40rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <strong>Nobu</strong>
+    <nav>
+      <a href="#arbeiten">Arbeiten</a>
+      <a href="#video">Video</a>
+      <a href="#about">Über mich</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <h1>Nobu</h1>
+  <p>Mediengestalter Bild und Ton, Cutter und TFP-Fotograf. Mein Schwerpunkt ist Cosplay, dazu Street Portrait und Events in der Oberpfalz.</p>
+  <a class="btn" href="#kontakt">Shooting anfragen</a>
+</div></div>
+
+<section id="arbeiten"><div class="wrap">
+  <h2>Arbeiten</h2>
+  <div class="filters" role="group" aria-label="Kategorie filtern">
+    <button aria-pressed="true" data-f="alle">Alle</button>
+    <button aria-pressed="false" data-f="cosplay">Cosplay</button>
+    <button aria-pressed="false" data-f="street">Street Portrait</button>
+    <button aria-pressed="false" data-f="event">Events</button>
+  </div>
+  <div class="grid" id="grid">
+    <!-- Pro Bild eine Zeile. Dateien in den Ordner "images" hochladen und Namen hier anpassen. -->
+    <figure data-c="cosplay"><img src="images/cosplay-1.jpg" alt="Cosplay-Portrait, Beschreibung anpassen" loading="lazy"></figure>
+    <figure data-c="cosplay"><img src="images/cosplay-2.jpg" alt="Cosplay-Shooting, Beschreibung anpassen" loading="lazy"></figure>
+    <figure data-c="cosplay"><img src="images/cosplay-3.jpg" alt="Cosplay-Shooting, Beschreibung anpassen" loading="lazy"></figure>
+    <figure data-c="street"><img src="images/street-1.jpg" alt="Street Portrait, Beschreibung anpassen" loading="lazy"></figure>
+    <figure data-c="street"><img src="images/street-2.jpg" alt="Street Portrait, Beschreibung anpassen" loading="lazy"></figure>
+    <figure data-c="event"><img src="images/event-1.jpg" alt="Eventfotografie, Beschreibung anpassen" loading="lazy"></figure>
+    <figure data-c="event"><img src="images/event-2.jpg" alt="Eventfotografie, Beschreibung anpassen" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section id="video"><div class="wrap">
+  <h2>Video</h2>
+  <!-- YouTube: https://www.youtube.com/embed/VIDEO_ID | Vimeo: https://player.vimeo.com/video/VIDEO_ID -->
+  <iframe class="video" src="https://www.youtube.com/embed/VIDEO_ID" title="Showreel" loading="lazy" allowfullscreen></iframe>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>Über mich</h2>
+  <div class="about">
+    <img src="images/portrait.jpg" alt="Porträt von Axel (Nobu)" loading="lazy">
+    <div>
+      <p>Ich bin Axel, online bekannt als Nobu oder nobulens. Ich mache eine Ausbildung zum Mediengestalter Bild und Ton mit Schwerpunkt Fotografie und Videoschnitt und arbeite in der Oberpfalz.</p>
+      <p>Am liebsten fotografiere ich Cosplay: Charakter, Kostüm und Location sollen zusammenpassen. Dazu kommen Street Portraits und Events. Shootings mache ich auf TFP-Basis, dabei tauschen wir Zeit gegen Bilder.</p>
+      <p>Ich schneide auch Videos, von Reels bis zum Eventrückblick.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="kontakt" class="contact"><div class="wrap">
+  <h2>Kontakt</h2>
+  <a class="big" href="mailto:sakexkappa@gmail.com">sakexkappa@gmail.com</a>
+  <a class="big" href="https://www.instagram.com/nobulens" target="_blank" rel="noopener">@nobulens auf Instagram</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a>
+  <span>© 2026 Axel (Nobu)</span>
+</div></footer>
+
+<div class="wrap legal">
+  <h3 id="impressum">Impressum</h3>
+  <p>Angaben gemäß § 5 DDG<br>Axel [Nachname]<br>[Straße und Hausnummer]<br>[PLZ Ort]<br>E-Mail: sakexkappa@gmail.com</p>
+
+  <h3 id="datenschutz">Datenschutz</h3>
+  <p>Diese Seite speichert selbst keine Daten und setzt keine Cookies. Gehostet wird sie bei GitHub Pages (GitHub Inc., USA), dabei kann deine IP-Adresse in Server-Logfiles erfasst werden. Schriften werden von Google Fonts geladen, eingebettete Videos stammen von YouTube bzw. Vimeo; beim Laden werden Daten an diese Anbieter übertragen. Wenn du mir eine E-Mail schreibst, verwende ich deine Angaben nur, um dir zu antworten. Du hast das Recht auf Auskunft, Berichtigung und Löschung. Kontakt: sakexkappa@gmail.com</p>
+</div>
+
+<script>
+const buttons=document.querySelectorAll('.filters button');
+const items=document.querySelectorAll('#grid figure');
+buttons.forEach(b=>b.addEventListener('click',()=>{
+  buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  items.forEach(f=>f.hidden=!(b.dataset.f==='alle'||f.dataset.c===b.dataset.f));
+}));
+document.querySelectorAll('#grid img').forEach(i=>i.addEventListener('error',()=>i.closest('figure').hidden=true));
+</script>
+</body>
+</html>
